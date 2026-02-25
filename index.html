@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stardew Valley Guide - Complete Companion</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-brand">
+                <h1 class="logo">🌾 Stardew Valley Guide</h1>
+            </div>
+            <div class="search-container">
+                <input type="text" id="searchInput" class="search-bar" placeholder="Search guides...">
+                <button id="searchBtn" class="search-btn">🔍</button>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#guides" class="nav-link">Guides</a></li>
+                <li><a href="#npc" class="nav-link">NPCs</a></li>
+                <li><a href="#crops" class="nav-link">Crops</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Welcome to Stardew Valley</h2>
+            <p>Your Complete Guide to Farming, Fishing, Mining, and More!</p>
+            <div class="hero-buttons">
+                <a href="#guides" class="btn btn-primary">Get Started</a>
+                <a href="#npc" class="btn btn-secondary">Explore NPCs</a>
+            </div>
+        </div>
+        <div class="hero-image">🚜</div>
+    </section>
+
+    <!-- Featured Guides Section -->
+    <section id="guides" class="guides-section">
+        <div class="container">
+            <h2 class="section-title">Featured Guides</h2>
+            <div class="cards-grid" id="guidesContainer">
+                <!-- Cards will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- NPCs Section -->
+    <section id="npc" class="npc-section">
+        <div class="container">
+            <h2 class="section-title">NPCs & Relationships</h2>
+            <div class="npc-grid" id="npcContainer">
+                <!-- NPC cards will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Crops Section -->
+    <section id="crops" class="crops-section">
+        <div class="container">
+            <h2 class="section-title">Crops & Seasons</h2>
+            <div class="filters">
+                <button class="filter-btn active" data-season="all">All Seasons</button>
+                <button class="filter-btn" data-season="spring">Spring</button>
+                <button class="filter-btn" data-season="summer">Summer</button>
+                <button class="filter-btn" data-season="fall">Fall</button>
+                <button class="filter-btn" data-season="winter">Winter</button>
+            </div>
+            <div class="crops-grid" id="cropsContainer">
+                <!-- Crop cards will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Guide Modal -->
+    <div id="guideModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modalBody">
+                <!-- Content will be populated by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <form class="contact-form" id="contactForm">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message..." rows="5" required></textarea>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Stardew Valley Guide. Made with 💚 for farmers.</p>
+            <p>This is a fan-made guide. Stardew Valley is created by ConcernedApe.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
